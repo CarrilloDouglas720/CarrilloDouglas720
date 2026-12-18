@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm CarrilloDouglas720 🚀
 
-<!--
-**CarrilloDouglas720/CarrilloDouglas720** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer. Code is poetry.
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Hello, world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🌱 Learning Bulgarian and Norwegian
+- 💬 Ask me about performance
+- 📍 Based in Galway
+
+## Daily drivers
+
+- Swift, PHP, SQL & PostgreSQL, Rust, JavaScript, Swift & iOS
+
+## Things I'm into
+
+- web performance
+- self-hosting
+
+_Feel free to reach out if something here resonates._
